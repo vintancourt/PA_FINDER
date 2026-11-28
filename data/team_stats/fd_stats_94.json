@@ -1,10 +1,10 @@
 {
-  "_fetched_at": "2026-11-24T21:52:11.152900",
+  "_fetched_at": "2026-11-28T19:32:25.435230",
   "stats": {
     "goals_for_avg_home": 1.606,
     "goals_against_avg_home": 1.726,
-    "goals_for_avg_away": 1.71,
-    "goals_against_avg_away": 2.042,
-    "sample_size": 24
+    "goals_for_avg_away": 1.596,
+    "goals_against_avg_away": 1.713,
+    "sample_size": 25
   }
 }
