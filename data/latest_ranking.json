@@ -1,239 +1,155 @@
 {
-  "generated_at": "2026-12-03T14:22:37.813734",
+  "generated_at": "2026-12-04T20:21:05.995968",
   "calls_used": 2,
   "call_budget": 90,
-  "fd_calls_used": 17,
-  "total_fixtures_evaluated": 29,
+  "fd_calls_used": 68,
+  "total_fixtures_evaluated": 68,
   "ranking": [
     {
-      "fixture_id": 1492480,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Atletico Paranaense",
-      "away_team": "Sao Paulo",
-      "model": {
-        "lambda_home": 1.76,
-        "lambda_away": 1.29,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.3561,
-        "prob_lead_2_away": 0.161,
-        "prob_lead_3_home": 0.1805,
-        "prob_lead_3_away": 0.0622,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Atletico Paranaense",
-        "pa_tier": "moderado",
-        "raw_score": 0.3034
-      }
-    },
-    {
-      "fixture_id": 1492481,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Bahia",
-      "away_team": "Atletico-MG",
-      "model": {
-        "lambda_home": null,
-        "lambda_away": null,
-        "favorite_side": null,
-        "prob_lead_2_home": null,
-        "prob_lead_2_away": null,
-        "prob_lead_3_home": null,
-        "prob_lead_3_away": null,
-        "duplo_green_label": "SEM DADOS SUFICIENTES",
-        "pa_label": "SEM DADOS SUFICIENTES",
-        "pa_tier": "sem_dados",
-        "raw_score": -1
-      }
-    },
-    {
-      "fixture_id": 1492482,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "RB Bragantino",
-      "away_team": "Fluminense",
-      "model": {
-        "lambda_home": 1.77,
-        "lambda_away": 1.4,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.335,
-        "prob_lead_2_away": 0.1858,
-        "prob_lead_3_home": 0.1685,
-        "prob_lead_3_away": 0.0766,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: RB Bragantino",
-        "pa_tier": "moderado",
-        "raw_score": 0.2851
-      }
-    },
-    {
-      "fixture_id": 1492483,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Cruzeiro",
-      "away_team": "Internacional",
-      "model": {
-        "lambda_home": 1.85,
-        "lambda_away": 0.87,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.4798,
-        "prob_lead_2_away": 0.0735,
-        "prob_lead_3_home": 0.2611,
-        "prob_lead_3_away": 0.0205,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Cruzeiro",
-        "pa_tier": "forte",
-        "raw_score": 0.4142
-      }
-    },
-    {
-      "fixture_id": 1492484,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Flamengo",
-      "away_team": "Chapecoense-sc",
-      "model": {
-        "lambda_home": 2.06,
-        "lambda_away": 0.82,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.5624,
-        "prob_lead_2_away": 0.0561,
-        "prob_lead_3_home": 0.3325,
-        "prob_lead_3_away": 0.0147,
-        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Flamengo",
-        "pa_tier": "forte",
-        "raw_score": 0.4934
-      }
-    },
-    {
-      "fixture_id": 1492485,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Gremio",
-      "away_team": "Mirassol",
-      "model": {
-        "lambda_home": 1.38,
-        "lambda_away": 1.02,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.2902,
-        "prob_lead_2_away": 0.1388,
-        "prob_lead_3_home": 0.1242,
-        "prob_lead_3_away": 0.0453,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "EVITAR PA NESSE JOGO",
-        "pa_tier": "evitar",
-        "raw_score": 0.2404
-      }
-    },
-    {
-      "fixture_id": 1492486,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Palmeiras",
-      "away_team": "Coritiba",
-      "model": {
-        "lambda_home": 2.06,
-        "lambda_away": 0.73,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.5863,
-        "prob_lead_2_away": 0.0448,
-        "prob_lead_3_home": 0.3489,
-        "prob_lead_3_away": 0.0106,
-        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Palmeiras",
-        "pa_tier": "forte",
-        "raw_score": 0.5151
-      }
-    },
-    {
-      "fixture_id": 1492487,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Remo",
-      "away_team": "Corinthians",
-      "model": {
-        "lambda_home": 1.48,
-        "lambda_away": 1.07,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.3144,
-        "prob_lead_2_away": 0.1394,
-        "prob_lead_3_home": 0.142,
-        "prob_lead_3_away": 0.0469,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Remo",
-        "pa_tier": "moderado",
-        "raw_score": 0.2627
-      }
-    },
-    {
-      "fixture_id": 1492488,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Santos",
-      "away_team": "Botafogo",
-      "model": {
-        "lambda_home": 1.57,
-        "lambda_away": 0.88,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.3799,
-        "prob_lead_2_away": 0.0933,
-        "prob_lead_3_home": 0.1816,
-        "prob_lead_3_away": 0.0266,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Santos",
-        "pa_tier": "moderado",
-        "raw_score": 0.3204
-      }
-    },
-    {
-      "fixture_id": 1492489,
-      "kickoff_utc": "2026-12-03T00:30:00+00:00",
-      "league_label": "Brasileirão Série A",
-      "league_order": 0,
-      "home_team": "Vasco DA Gama",
-      "away_team": "Vitoria",
-      "model": {
-        "lambda_home": 1.78,
-        "lambda_away": 1.5,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.3224,
-        "prob_lead_2_away": 0.2052,
-        "prob_lead_3_home": 0.1621,
-        "prob_lead_3_away": 0.0887,
-        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Vasco DA Gama",
-        "pa_tier": "moderado",
-        "raw_score": 0.2743
-      }
-    },
-    {
-      "fixture_id": 1557496,
-      "kickoff_utc": "2026-12-03T20:00:00+00:00",
+      "fixture_id": 1557500,
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
       "league_label": "Premier League",
       "league_order": 5,
-      "home_team": "Tottenham",
-      "away_team": "Fulham",
+      "home_team": "Chelsea",
+      "away_team": "Liverpool",
       "model": {
-        "lambda_home": 1.28,
-        "lambda_away": 0.75,
-        "favorite_side": "home",
-        "prob_lead_2_home": 0.306,
-        "prob_lead_2_away": 0.0878,
-        "prob_lead_3_home": 0.1252,
-        "prob_lead_3_away": 0.0222,
+        "lambda_home": 1.71,
+        "lambda_away": 2.1,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.2113,
+        "prob_lead_2_away": 0.3715,
+        "prob_lead_3_home": 0.0986,
+        "prob_lead_3_away": 0.2074,
         "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
-        "pa_label": "PEGAR PA NESSE TIME: Tottenham",
+        "pa_label": "PEGAR PA NESSE TIME: Liverpool",
         "pa_tier": "moderado",
-        "raw_score": 0.2518
+        "raw_score": 0.3223
+      }
+    },
+    {
+      "fixture_id": 1557497,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Aston Villa",
+      "away_team": "Crystal Palace",
+      "model": {
+        "lambda_home": 2.2,
+        "lambda_away": 0.92,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5817,
+        "prob_lead_2_away": 0.0623,
+        "prob_lead_3_home": 0.3575,
+        "prob_lead_3_away": 0.0178,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Aston Villa",
+        "pa_tier": "forte",
+        "raw_score": 0.5144
+      }
+    },
+    {
+      "fixture_id": 1557498,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Bournemouth",
+      "away_team": "Hull City",
+      "model": {
+        "lambda_home": 1.46,
+        "lambda_away": 0.92,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3348,
+        "prob_lead_2_away": 0.1095,
+        "prob_lead_3_home": 0.1508,
+        "prob_lead_3_away": 0.0326,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Bournemouth",
+        "pa_tier": "moderado",
+        "raw_score": 0.2796
+      }
+    },
+    {
+      "fixture_id": 1557502,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Leeds",
+      "away_team": "Ipswich",
+      "model": {
+        "lambda_home": 2.02,
+        "lambda_away": 0.79,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5566,
+        "prob_lead_2_away": 0.0539,
+        "prob_lead_3_home": 0.325,
+        "prob_lead_3_away": 0.0137,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Leeds",
+        "pa_tier": "forte",
+        "raw_score": 0.4872
+      }
+    },
+    {
+      "fixture_id": 1557503,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Manchester United",
+      "away_team": "Coventry",
+      "model": {
+        "lambda_home": 2.05,
+        "lambda_away": 1.63,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3713,
+        "prob_lead_2_away": 0.2023,
+        "prob_lead_3_home": 0.2048,
+        "prob_lead_3_away": 0.0918,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Manchester United",
+        "pa_tier": "moderado",
+        "raw_score": 0.3214
+      }
+    },
+    {
+      "fixture_id": 1557505,
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Nottingham Forest",
+      "away_team": "Brighton",
+      "model": {
+        "lambda_home": 1.33,
+        "lambda_away": 1.23,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2398,
+        "prob_lead_2_away": 0.1976,
+        "prob_lead_3_home": 0.0982,
+        "prob_lead_3_away": 0.0755,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.1973
+      }
+    },
+    {
+      "fixture_id": 1557499,
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "league_label": "Premier League",
+      "league_order": 5,
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "model": {
+        "lambda_home": 1.88,
+        "lambda_away": 1.32,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3841,
+        "prob_lead_2_away": 0.1555,
+        "prob_lead_3_home": 0.2036,
+        "prob_lead_3_away": 0.0608,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Brentford",
+        "pa_tier": "moderado",
+        "raw_score": 0.33
       }
     },
     {
@@ -258,6 +174,216 @@
       }
     },
     {
+      "fixture_id": 1563299,
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Bolton",
+      "away_team": "Blackburn",
+      "model": {
+        "lambda_home": 1.45,
+        "lambda_away": 1.8,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.1926,
+        "prob_lead_2_away": 0.3356,
+        "prob_lead_3_home": 0.0813,
+        "prob_lead_3_away": 0.1706,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Blackburn",
+        "pa_tier": "moderado",
+        "raw_score": 0.2861
+      }
+    },
+    {
+      "fixture_id": 1563300,
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Bristol City",
+      "away_team": "Swansea",
+      "model": {
+        "lambda_home": 1.59,
+        "lambda_away": 1.25,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.313,
+        "prob_lead_2_away": 0.1709,
+        "prob_lead_3_home": 0.1474,
+        "prob_lead_3_away": 0.0651,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Bristol City",
+        "pa_tier": "moderado",
+        "raw_score": 0.2634
+      }
+    },
+    {
+      "fixture_id": 1563304,
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Middlesbrough",
+      "away_team": "Derby",
+      "model": {
+        "lambda_home": 1.79,
+        "lambda_away": 0.78,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.4797,
+        "prob_lead_2_away": 0.0636,
+        "prob_lead_3_home": 0.2561,
+        "prob_lead_3_away": 0.0163,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Middlesbrough",
+        "pa_tier": "forte",
+        "raw_score": 0.4126
+      }
+    },
+    {
+      "fixture_id": 1563309,
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Watford",
+      "away_team": "Millwall",
+      "model": {
+        "lambda_home": 1.24,
+        "lambda_away": 0.97,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2533,
+        "prob_lead_2_away": 0.1416,
+        "prob_lead_3_home": 0.0996,
+        "prob_lead_3_away": 0.0447,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.2072
+      }
+    },
+    {
+      "fixture_id": 1563302,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Cardiff",
+      "away_team": "Lincoln",
+      "model": {
+        "lambda_home": 1.53,
+        "lambda_away": 1.76,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.2161,
+        "prob_lead_2_away": 0.3114,
+        "prob_lead_3_home": 0.0953,
+        "prob_lead_3_away": 0.1552,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Lincoln",
+        "pa_tier": "moderado",
+        "raw_score": 0.2645
+      }
+    },
+    {
+      "fixture_id": 1563303,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Charlton",
+      "away_team": "Birmingham",
+      "model": {
+        "lambda_home": 1.34,
+        "lambda_away": 1.16,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2525,
+        "prob_lead_2_away": 0.1779,
+        "prob_lead_3_home": 0.1042,
+        "prob_lead_3_away": 0.0646,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.208
+      }
+    },
+    {
+      "fixture_id": 1563305,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Norwich",
+      "away_team": "Wrexham",
+      "model": {
+        "lambda_home": 1.5,
+        "lambda_away": 1.06,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3221,
+        "prob_lead_2_away": 0.1352,
+        "prob_lead_3_home": 0.147,
+        "prob_lead_3_away": 0.0451,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Norwich",
+        "pa_tier": "moderado",
+        "raw_score": 0.2696
+      }
+    },
+    {
+      "fixture_id": 1563306,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Portsmouth",
+      "away_team": "West Brom",
+      "model": {
+        "lambda_home": 1.46,
+        "lambda_away": 1.53,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.229,
+        "prob_lead_2_away": 0.2605,
+        "prob_lead_3_home": 0.0986,
+        "prob_lead_3_away": 0.1172,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.2175
+      }
+    },
+    {
+      "fixture_id": 1563308,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Stoke City",
+      "away_team": "QPR",
+      "model": {
+        "lambda_home": 1.22,
+        "lambda_away": 1.09,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2266,
+        "prob_lead_2_away": 0.1758,
+        "prob_lead_3_home": 0.0869,
+        "prob_lead_3_away": 0.0614,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.1847
+      }
+    },
+    {
+      "fixture_id": 1563310,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Championship (Inglaterra)",
+      "league_order": 6,
+      "home_team": "Wolves",
+      "away_team": "Southampton",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
       "fixture_id": 1570473,
       "kickoff_utc": "2026-12-04T20:00:00+00:00",
       "league_label": "LaLiga",
@@ -279,6 +405,174 @@
       }
     },
     {
+      "fixture_id": 1570479,
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "league_label": "LaLiga",
+      "league_order": 7,
+      "home_team": "Racing Santander",
+      "away_team": "Deportivo La Coruna",
+      "model": {
+        "lambda_home": 1.77,
+        "lambda_away": 1.45,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3295,
+        "prob_lead_2_away": 0.1948,
+        "prob_lead_3_home": 0.1659,
+        "prob_lead_3_away": 0.0822,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Racing Santander",
+        "pa_tier": "moderado",
+        "raw_score": 0.2805
+      }
+    },
+    {
+      "fixture_id": 1570480,
+      "kickoff_utc": "2026-12-05T15:15:00+00:00",
+      "league_label": "LaLiga",
+      "league_order": 7,
+      "home_team": "Rayo Vallecano",
+      "away_team": "Levante",
+      "model": {
+        "lambda_home": 1.46,
+        "lambda_away": 0.94,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3333,
+        "prob_lead_2_away": 0.1127,
+        "prob_lead_3_home": 0.1504,
+        "prob_lead_3_away": 0.0341,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Rayo Vallecano",
+        "pa_tier": "moderado",
+        "raw_score": 0.2784
+      }
+    },
+    {
+      "fixture_id": 1570482,
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "league_label": "LaLiga",
+      "league_order": 7,
+      "home_team": "Villarreal",
+      "away_team": "Real Sociedad",
+      "model": {
+        "lambda_home": 1.86,
+        "lambda_away": 1.9,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.2752,
+        "prob_lead_2_away": 0.2914,
+        "prob_lead_3_home": 0.1387,
+        "prob_lead_3_away": 0.1495,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.2488
+      }
+    },
+    {
+      "fixture_id": 1570476,
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "league_label": "LaLiga",
+      "league_order": 7,
+      "home_team": "Barcelona",
+      "away_team": "Celta Vigo",
+      "model": {
+        "lambda_home": 2.4,
+        "lambda_away": 0.79,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.6793,
+        "prob_lead_2_away": 0.0395,
+        "prob_lead_3_home": 0.4482,
+        "prob_lead_3_away": 0.0098,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Barcelona",
+        "pa_tier": "forte",
+        "raw_score": 0.61
+      }
+    },
+    {
+      "fixture_id": 1570055,
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "league_label": "LaLiga 2",
+      "league_order": 8,
+      "home_team": "Real Sociedad II",
+      "away_team": "Leganes",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1570056,
+      "kickoff_utc": "2026-12-05T15:15:00+00:00",
+      "league_label": "LaLiga 2",
+      "league_order": 8,
+      "home_team": "Sabadell",
+      "away_team": "Eibar",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1570047,
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "league_label": "LaLiga 2",
+      "league_order": 8,
+      "home_team": "FC Andorra",
+      "away_team": "Oviedo",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1570057,
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "league_label": "LaLiga 2",
+      "league_order": 8,
+      "home_team": "Tenerife",
+      "away_team": "Eldense",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
       "fixture_id": 1575239,
       "kickoff_utc": "2026-12-04T19:30:00+00:00",
       "league_label": "Bundesliga",
@@ -297,6 +591,132 @@
         "pa_label": "PEGAR PA NESSE TIME: Bayern München",
         "pa_tier": "forte",
         "raw_score": 0.6923
+      }
+    },
+    {
+      "fixture_id": 1575240,
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "RB Leipzig",
+      "away_team": "FSV Mainz 05",
+      "model": {
+        "lambda_home": 2.67,
+        "lambda_away": 1.53,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5627,
+        "prob_lead_2_away": 0.1215,
+        "prob_lead_3_home": 0.3738,
+        "prob_lead_3_away": 0.0505,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: RB Leipzig",
+        "pa_tier": "forte",
+        "raw_score": 0.506
+      }
+    },
+    {
+      "fixture_id": 1575241,
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Borussia Mönchengladbach",
+      "model": {
+        "lambda_home": 2.84,
+        "lambda_away": 1.3,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.6628,
+        "prob_lead_2_away": 0.079,
+        "prob_lead_3_home": 0.4662,
+        "prob_lead_3_away": 0.0288,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Bayer Leverkusen",
+        "pa_tier": "forte",
+        "raw_score": 0.6038
+      }
+    },
+    {
+      "fixture_id": 1575242,
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "SC Freiburg",
+      "away_team": "1899 Hoffenheim",
+      "model": {
+        "lambda_home": 2.28,
+        "lambda_away": 0.98,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5894,
+        "prob_lead_2_away": 0.0667,
+        "prob_lead_3_home": 0.3692,
+        "prob_lead_3_away": 0.02,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: SC Freiburg",
+        "pa_tier": "forte",
+        "raw_score": 0.5233
+      }
+    },
+    {
+      "fixture_id": 1575244,
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "FC Augsburg",
+      "away_team": "1. FC Köln",
+      "model": {
+        "lambda_home": 2.03,
+        "lambda_away": 1.13,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.4716,
+        "prob_lead_2_away": 0.1058,
+        "prob_lead_3_home": 0.2682,
+        "prob_lead_3_away": 0.0362,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: FC Augsburg",
+        "pa_tier": "forte",
+        "raw_score": 0.4106
+      }
+    },
+    {
+      "fixture_id": 1575245,
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "Union Berlin",
+      "away_team": "Hamburger SV",
+      "model": {
+        "lambda_home": 1.98,
+        "lambda_away": 1.34,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.4099,
+        "prob_lead_2_away": 0.1491,
+        "prob_lead_3_home": 0.2252,
+        "prob_lead_3_away": 0.0585,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Union Berlin",
+        "pa_tier": "moderado",
+        "raw_score": 0.3545
+      }
+    },
+    {
+      "fixture_id": 1575243,
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "league_label": "Bundesliga",
+      "league_order": 9,
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Werder Bremen",
+      "model": {
+        "lambda_home": 1.69,
+        "lambda_away": 1.27,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3369,
+        "prob_lead_2_away": 0.1649,
+        "prob_lead_3_home": 0.1653,
+        "prob_lead_3_away": 0.0632,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Eintracht Frankfurt",
+        "pa_tier": "moderado",
+        "raw_score": 0.2854
       }
     },
     {
@@ -342,6 +762,90 @@
       }
     },
     {
+      "fixture_id": 1576255,
+      "kickoff_utc": "2026-12-05T12:00:00+00:00",
+      "league_label": "2. Bundesliga",
+      "league_order": 10,
+      "home_team": "1. FC Kaiserslautern",
+      "away_team": "SpVgg Greuther Fürth",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1576256,
+      "kickoff_utc": "2026-12-05T12:00:00+00:00",
+      "league_label": "2. Bundesliga",
+      "league_order": 10,
+      "home_team": "Karlsruher SC",
+      "away_team": "Holstein Kiel",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1576257,
+      "kickoff_utc": "2026-12-05T12:00:00+00:00",
+      "league_label": "2. Bundesliga",
+      "league_order": 10,
+      "home_team": "1. FC Nürnberg",
+      "away_team": "VfL Bochum",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1576254,
+      "kickoff_utc": "2026-12-05T19:30:00+00:00",
+      "league_label": "2. Bundesliga",
+      "league_order": 10,
+      "home_team": "Hannover 96",
+      "away_team": "Hertha BSC",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
       "fixture_id": 1552844,
       "kickoff_utc": "2026-12-04T19:45:00+00:00",
       "league_label": "Ligue 1",
@@ -360,6 +864,111 @@
         "pa_label": "PEGAR PA NESSE TIME: Paris Saint Germain",
         "pa_tier": "forte",
         "raw_score": 0.398
+      }
+    },
+    {
+      "fixture_id": 1552838,
+      "kickoff_utc": "2026-12-05T16:15:00+00:00",
+      "league_label": "Ligue 1",
+      "league_order": 11,
+      "home_team": "Lille",
+      "away_team": "Auxerre",
+      "model": {
+        "lambda_home": 1.98,
+        "lambda_away": 1.39,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.3994,
+        "prob_lead_2_away": 0.1593,
+        "prob_lead_3_home": 0.2187,
+        "prob_lead_3_away": 0.0644,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Lille",
+        "pa_tier": "moderado",
+        "raw_score": 0.3452
+      }
+    },
+    {
+      "fixture_id": 1552837,
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "league_label": "Ligue 1",
+      "league_order": 11,
+      "home_team": "Lens",
+      "away_team": "Le Havre",
+      "model": {
+        "lambda_home": 1.7,
+        "lambda_away": 1.95,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.2304,
+        "prob_lead_2_away": 0.3312,
+        "prob_lead_3_home": 0.1085,
+        "prob_lead_3_away": 0.1752,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Le Havre",
+        "pa_tier": "moderado",
+        "raw_score": 0.2844
+      }
+    },
+    {
+      "fixture_id": 1552840,
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "league_label": "Ligue 1",
+      "league_order": 11,
+      "home_team": "Monaco",
+      "away_team": "Angers",
+      "model": {
+        "lambda_home": 1.93,
+        "lambda_away": 0.86,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5076,
+        "prob_lead_2_away": 0.0683,
+        "prob_lead_3_home": 0.2851,
+        "prob_lead_3_away": 0.0188,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Monaco",
+        "pa_tier": "forte",
+        "raw_score": 0.4409
+      }
+    },
+    {
+      "fixture_id": 1552841,
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "league_label": "Ligue 1",
+      "league_order": 11,
+      "home_team": "Paris FC",
+      "away_team": "Le Mans",
+      "model": {
+        "lambda_home": 2.41,
+        "lambda_away": 1.09,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.5991,
+        "prob_lead_2_away": 0.0749,
+        "prob_lead_3_home": 0.386,
+        "prob_lead_3_away": 0.0243,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Paris FC",
+        "pa_tier": "forte",
+        "raw_score": 0.5351
+      }
+    },
+    {
+      "fixture_id": 1552843,
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "league_label": "Ligue 1",
+      "league_order": 11,
+      "home_team": "Strasbourg",
+      "away_team": "Lorient",
+      "model": {
+        "lambda_home": 1.42,
+        "lambda_away": 1.37,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2438,
+        "prob_lead_2_away": 0.2227,
+        "prob_lead_3_home": 0.1043,
+        "prob_lead_3_away": 0.0922,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.202
       }
     },
     {
@@ -384,6 +993,69 @@
       }
     },
     {
+      "fixture_id": 1550224,
+      "kickoff_utc": "2026-12-05T14:00:00+00:00",
+      "league_label": "Série A",
+      "league_order": 12,
+      "home_team": "Monza",
+      "away_team": "Como",
+      "model": {
+        "lambda_home": 1.66,
+        "lambda_away": 2.15,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.1973,
+        "prob_lead_2_away": 0.3907,
+        "prob_lead_3_home": 0.0902,
+        "prob_lead_3_away": 0.2218,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Como",
+        "pa_tier": "moderado",
+        "raw_score": 0.34
+      }
+    },
+    {
+      "fixture_id": 1550220,
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "league_label": "Série A",
+      "league_order": 12,
+      "home_team": "Frosinone",
+      "away_team": "Inter",
+      "model": {
+        "lambda_home": 2.28,
+        "lambda_away": 1.58,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.4451,
+        "prob_lead_2_away": 0.1652,
+        "prob_lead_3_home": 0.2653,
+        "prob_lead_3_away": 0.072,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Frosinone",
+        "pa_tier": "moderado",
+        "raw_score": 0.3911
+      }
+    },
+    {
+      "fixture_id": 1550225,
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "league_label": "Série A",
+      "league_order": 12,
+      "home_team": "Napoli",
+      "away_team": "Lecce",
+      "model": {
+        "lambda_home": 1.87,
+        "lambda_away": 1.19,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.4103,
+        "prob_lead_2_away": 0.1291,
+        "prob_lead_3_home": 0.2191,
+        "prob_lead_3_away": 0.0464,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Napoli",
+        "pa_tier": "moderado",
+        "raw_score": 0.353
+      }
+    },
+    {
       "fixture_id": 1575562,
       "kickoff_utc": "2026-12-04T20:15:00+00:00",
       "league_label": "Liga Portugal",
@@ -405,12 +1077,138 @@
       }
     },
     {
+      "fixture_id": 1575559,
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "league_label": "Liga Portugal",
+      "league_order": 13,
+      "home_team": "Nacional",
+      "away_team": "Benfica",
+      "model": {
+        "lambda_home": 1.19,
+        "lambda_away": 2.23,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.1004,
+        "prob_lead_2_away": 0.5194,
+        "prob_lead_3_home": 0.0353,
+        "prob_lead_3_away": 0.3142,
+        "duplo_green_label": "GRANDE CHANCE DE DUPLO GREEN",
+        "pa_label": "PEGAR PA NESSE TIME: Benfica",
+        "pa_tier": "forte",
+        "raw_score": 0.4578
+      }
+    },
+    {
+      "fixture_id": 1575561,
+      "kickoff_utc": "2026-12-05T18:00:00+00:00",
+      "league_label": "Liga Portugal",
+      "league_order": 13,
+      "home_team": "Santa Clara",
+      "away_team": "FC Porto",
+      "model": {
+        "lambda_home": 1.16,
+        "lambda_away": 1.45,
+        "favorite_side": "away",
+        "prob_lead_2_home": 0.1662,
+        "prob_lead_2_away": 0.2845,
+        "prob_lead_3_home": 0.0602,
+        "prob_lead_3_away": 0.1249,
+        "duplo_green_label": "CHANCE MODERADA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.2366
+      }
+    },
+    {
+      "fixture_id": 1575555,
+      "kickoff_utc": "2026-12-05T20:30:00+00:00",
+      "league_label": "Liga Portugal",
+      "league_order": 13,
+      "home_team": "SC Braga",
+      "away_team": "Arouca",
+      "model": {
+        "lambda_home": 1.18,
+        "lambda_away": 1.01,
+        "favorite_side": "home",
+        "prob_lead_2_home": 0.2306,
+        "prob_lead_2_away": 0.156,
+        "prob_lead_3_home": 0.0871,
+        "prob_lead_3_away": 0.0509,
+        "duplo_green_label": "CHANCE QUASE NULA DE DUPLO GREEN",
+        "pa_label": "EVITAR PA NESSE JOGO",
+        "pa_tier": "evitar",
+        "raw_score": 0.1876
+      }
+    },
+    {
       "fixture_id": 1584488,
       "kickoff_utc": "2026-12-04T17:00:00+00:00",
       "league_label": "SuperLig (Turquia)",
       "league_order": 14,
       "home_team": "Galatasaray",
       "away_team": "Rizespor",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1584491,
+      "kickoff_utc": "2026-12-05T10:30:00+00:00",
+      "league_label": "SuperLig (Turquia)",
+      "league_order": 14,
+      "home_team": "Konyaspor",
+      "away_team": "Gaziantep FK",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1584484,
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "league_label": "SuperLig (Turquia)",
+      "league_order": 14,
+      "home_team": "Amed",
+      "away_team": "Alanyaspor",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1584485,
+      "kickoff_utc": "2026-12-05T16:00:00+00:00",
+      "league_label": "SuperLig (Turquia)",
+      "league_order": 14,
+      "home_team": "Başakşehir",
+      "away_team": "Fenerbahçe",
       "model": {
         "lambda_home": null,
         "lambda_away": null,
@@ -447,12 +1245,12 @@
       }
     },
     {
-      "fixture_id": 1653398,
-      "kickoff_utc": "2026-12-03T18:00:00+00:00",
-      "league_label": "Allsvenskan",
-      "league_order": 16,
-      "home_team": "Varbergs BoIS FC",
-      "away_team": "Orgryte IS",
+      "fixture_id": 1494820,
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "league_label": "Eliteserien",
+      "league_order": 15,
+      "home_team": "Aalesund",
+      "away_team": "Bodo/Glimt",
       "model": {
         "lambda_home": null,
         "lambda_away": null,
@@ -468,96 +1266,12 @@
       }
     },
     {
-      "fixture_id": 1648056,
-      "kickoff_utc": "2026-12-03T01:00:00+00:00",
-      "league_label": "Copa Centro-Americana CONCACAF",
-      "league_order": 21,
-      "home_team": "CS Cartagines",
-      "away_team": "LD Alajuelense",
-      "model": {
-        "lambda_home": null,
-        "lambda_away": null,
-        "favorite_side": null,
-        "prob_lead_2_home": null,
-        "prob_lead_2_away": null,
-        "prob_lead_3_home": null,
-        "prob_lead_3_away": null,
-        "duplo_green_label": "SEM DADOS SUFICIENTES",
-        "pa_label": "SEM DADOS SUFICIENTES",
-        "pa_tier": "sem_dados",
-        "raw_score": -1
-      }
-    },
-    {
-      "fixture_id": 1653394,
-      "kickoff_utc": "2026-12-03T00:00:00+00:00",
-      "league_label": "MLS",
-      "league_order": 23,
-      "home_team": "New England Revolution",
-      "away_team": "Philadelphia Union",
-      "model": {
-        "lambda_home": null,
-        "lambda_away": null,
-        "favorite_side": null,
-        "prob_lead_2_home": null,
-        "prob_lead_2_away": null,
-        "prob_lead_3_home": null,
-        "prob_lead_3_away": null,
-        "duplo_green_label": "SEM DADOS SUFICIENTES",
-        "pa_label": "SEM DADOS SUFICIENTES",
-        "pa_tier": "sem_dados",
-        "raw_score": -1
-      }
-    },
-    {
-      "fixture_id": 1653395,
-      "kickoff_utc": "2026-12-03T01:30:00+00:00",
-      "league_label": "MLS",
-      "league_order": 23,
-      "home_team": "St. Louis City",
-      "away_team": "Los Angeles FC",
-      "model": {
-        "lambda_home": null,
-        "lambda_away": null,
-        "favorite_side": null,
-        "prob_lead_2_home": null,
-        "prob_lead_2_away": null,
-        "prob_lead_3_home": null,
-        "prob_lead_3_away": null,
-        "duplo_green_label": "SEM DADOS SUFICIENTES",
-        "pa_label": "SEM DADOS SUFICIENTES",
-        "pa_tier": "sem_dados",
-        "raw_score": -1
-      }
-    },
-    {
-      "fixture_id": 1653396,
-      "kickoff_utc": "2026-12-03T03:00:00+00:00",
-      "league_label": "MLS",
-      "league_order": 23,
-      "home_team": "San Jose Earthquakes",
-      "away_team": "Houston Dynamo",
-      "model": {
-        "lambda_home": null,
-        "lambda_away": null,
-        "favorite_side": null,
-        "prob_lead_2_home": null,
-        "prob_lead_2_away": null,
-        "prob_lead_3_home": null,
-        "prob_lead_3_away": null,
-        "duplo_green_label": "SEM DADOS SUFICIENTES",
-        "pa_label": "SEM DADOS SUFICIENTES",
-        "pa_tier": "sem_dados",
-        "raw_score": -1
-      }
-    },
-    {
-      "fixture_id": 1653454,
-      "kickoff_utc": "2026-12-03T02:00:00+00:00",
-      "league_label": "Liga MX",
-      "league_order": 24,
-      "home_team": "Toluca",
-      "away_team": "Cruz Azul",
+      "fixture_id": 1494827,
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "league_label": "Eliteserien",
+      "league_order": 15,
+      "home_team": "Valerenga",
+      "away_team": "Rosenborg",
       "model": {
         "lambda_home": null,
         "lambda_away": null,
@@ -600,6 +1314,111 @@
       "league_order": 26,
       "home_team": "FC Tokyo",
       "away_team": "Kawasaki Frontale",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1556173,
+      "kickoff_utc": "2026-12-05T04:00:00+00:00",
+      "league_label": "J1 (Japão)",
+      "league_order": 26,
+      "home_team": "JEF United Chiba",
+      "away_team": "Kashima",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1556178,
+      "kickoff_utc": "2026-12-05T05:00:00+00:00",
+      "league_label": "J1 (Japão)",
+      "league_order": 26,
+      "home_team": "Urawa",
+      "away_team": "Nagoya Grampus",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1556179,
+      "kickoff_utc": "2026-12-05T05:00:00+00:00",
+      "league_label": "J1 (Japão)",
+      "league_order": 26,
+      "home_team": "Tokyo Verdy",
+      "away_team": "Kyoto Sanga",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1556172,
+      "kickoff_utc": "2026-12-05T06:00:00+00:00",
+      "league_label": "J1 (Japão)",
+      "league_order": 26,
+      "home_team": "Cerezo Osaka",
+      "away_team": "Mito Hollyhock",
+      "model": {
+        "lambda_home": null,
+        "lambda_away": null,
+        "favorite_side": null,
+        "prob_lead_2_home": null,
+        "prob_lead_2_away": null,
+        "prob_lead_3_home": null,
+        "prob_lead_3_away": null,
+        "duplo_green_label": "SEM DADOS SUFICIENTES",
+        "pa_label": "SEM DADOS SUFICIENTES",
+        "pa_tier": "sem_dados",
+        "raw_score": -1
+      }
+    },
+    {
+      "fixture_id": 1556180,
+      "kickoff_utc": "2026-12-05T06:00:00+00:00",
+      "league_label": "J1 (Japão)",
+      "league_order": 26,
+      "home_team": "V-varen Nagasaki",
+      "away_team": "Shimizu S-pulse",
       "model": {
         "lambda_home": null,
         "lambda_away": null,
