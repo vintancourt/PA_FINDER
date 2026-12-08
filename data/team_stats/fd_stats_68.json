@@ -1,10 +1,10 @@
 {
-  "_fetched_at": "2026-12-04T20:15:37.222566",
+  "_fetched_at": "2026-12-08T01:06:27.810600",
   "stats": {
-    "goals_for_avg_home": 2.222,
-    "goals_against_avg_home": 1.112,
+    "goals_for_avg_home": 1.547,
+    "goals_against_avg_home": 1.304,
     "goals_for_avg_away": 2.563,
     "goals_against_avg_away": 0.9,
-    "sample_size": 10
+    "sample_size": 11
   }
 }
